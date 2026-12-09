@@ -931,7 +931,7 @@ __attribute__((constructor)) void hos_ps5_clock_init(void) {
    message). */
 const char *hos_ps5_nup(void) {
     static const char *const places[] = {"/app0/oot.nup", "/data/homebrew/PPSA93339/oot.nup", "/data/lichii/roms/oot/oot.nup",
-                                         "/data/prosperoeden/roms/oot/oot.nup"};
+                                         "/data/prosperoeden/roms/oot/oot.nup", "/data/eglantineps5/roms/oot.nup"};
     const char *set = getenv("HOS_PS5_NUP");
     if (set && *set) return set;
     for (size_t i = 0; i < sizeof places / sizeof *places; i++)
